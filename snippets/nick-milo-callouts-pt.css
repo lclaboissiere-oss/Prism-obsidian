@@ -1,0 +1,1401 @@
+/* Aliases em PORTUGUÊS do Nick Milo's Callout Pack.
+   Gerado automaticamente — os nomes em inglês continuam válidos
+   (definidos no snippet original nick-milo-callouts.css). */
+
+/*
+Nick Milo's Callout Pack for Obsidian (Version: 1.0)
+> A cool collection of compelling callouts.
+
+Pay it forward. Support an Obsidian developer.
+
+Theme Code is distributed under the MIT License.
+
+Special code is added to work with the Prism theme by Damian Korcz <https://github.com/damiankorcz>
+
+COLOR LISTS
+
+PURPLE: Calendar, Globe, Industry, Network, Orbit, Venetian, Video
+CYAN: Blocks, Map, Radar, Rocket, Planet, User
+ORANGE: Book, Boxes, Compass, Keaton, Shell, Tram-front
+YELLOW: Combine, Connect, Puzzle, Sparkles, Sun
+GREY: Box, Command, Cross, Hexagon, Link, Script, Notes
+PINK: Activity, Joystick, Milestone, Rainbow, Tower 
+MINT: Cable-car, Castle, Combo, Camera, Play, Recycle
+GREEN: Bike, Contact, Leaf, Sprout, Train, Training, Trees
+BLUE: Anchor, Locate-fixed, Parking-square, Sailboat, Ship, Shipwheel, Snowflake
+RED: Award, Cone, Fingerprint, Watch
+
+-------------
+*/
+
+/* activity */
+
+.callout[data-callout="atividade"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: activity;
+}
+
+.prism-theme .callout[data-callout="atividade"] > .callout-title {
+    color: var(--color-pink-text);
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+.prism-theme .callout[data-callout="atividade"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-pink-text);
+}
+
+.prism-theme .callout[data-callout="atividade"] > .callout-content {
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+/* anchor */
+
+.callout[data-callout="ancora"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: anchor;
+}
+
+.prism-theme .callout[data-callout="ancora"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="ancora"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="ancora"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+
+/* award */
+
+.callout[data-callout="premio"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: award;
+}
+
+.prism-theme .callout[data-callout="premio"] > .callout-title {
+    color: var(--color-red-text);
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+.prism-theme .callout[data-callout="premio"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-red-text);
+}
+
+.prism-theme .callout[data-callout="premio"] > .callout-content {
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+/* bike */
+.callout[data-callout="bicicleta"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: bike;
+}
+
+.prism-theme .callout[data-callout="bicicleta"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="bicicleta"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="bicicleta"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+/* blocks */
+.callout[data-callout="blocos"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: blocks;
+}
+
+.prism-theme .callout[data-callout="blocos"] > .callout-title {
+    color: var(--color-cyan-text);
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+.prism-theme .callout[data-callout="blocos"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-cyan-text);
+}
+
+.prism-theme .callout[data-callout="blocos"] > .callout-content {
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+
+/* book */
+
+.callout[data-callout="livro"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: book;
+}
+
+.prism-theme .callout[data-callout="livro"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="livro"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="livro"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+/* box */
+
+.callout[data-callout="caixa"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: box;
+}
+
+
+.prism-theme .callout[data-callout="caixa"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="caixa"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="caixa"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+/* boxes */
+
+.callout[data-callout="caixas"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: boxes;
+}
+
+.prism-theme .callout[data-callout="caixas"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="caixas"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="caixas"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+
+
+
+/* cable-car */
+
+.callout[data-callout="teleferico"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: cable-car;
+}
+
+.prism-theme .callout[data-callout="teleferico"] > .callout-title {
+    color: var(--color-mint-text);
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+.prism-theme .callout[data-callout="teleferico"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-mint-text);
+}
+
+.prism-theme .callout[data-callout="teleferico"] > .callout-content {
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+
+
+
+/* calendar */
+
+.callout[data-callout="calendario"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: calendar-days;
+}
+
+
+.prism-theme .callout[data-callout="calendario"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="calendario"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="calendario"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+
+/* camera */
+
+.callout[data-callout="camera"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: camera;
+}
+
+.prism-theme .callout[data-callout="camera"] > .callout-title {
+    color: var(--color-mint-text);
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+.prism-theme .callout[data-callout="camera"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-mint-text);
+}
+
+.prism-theme .callout[data-callout="camera"] > .callout-content {
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+
+/* castle mint */
+.callout[data-callout="castelo"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: castle;
+}
+
+.prism-theme .callout[data-callout="castelo"] > .callout-title {
+    color: var(--color-mint-text);
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+.prism-theme .callout[data-callout="castelo"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-mint-text);
+}
+
+.prism-theme .callout[data-callout="castelo"] > .callout-content {
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+/* castle orange */
+.callout[data-callout="castelo-alt"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: castle;
+}
+
+.prism-theme .callout[data-callout="castelo-alt"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="castelo-alt"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="castelo-alt"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+/* combine */
+
+.callout[data-callout="combinar"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: combine;
+}
+
+.prism-theme .callout[data-callout="combinar"] > .callout-title {
+    color: var(--color-yellow-text);
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+.prism-theme .callout[data-callout="combinar"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-yellow-text);
+}
+
+.prism-theme .callout[data-callout="combinar"] > .callout-content {
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+
+/* combo */
+
+.callout[data-callout="combo"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: gamepad;
+}
+
+.prism-theme .callout[data-callout="combo"] > .callout-title {
+    color: var(--color-mint-text);
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+.prism-theme .callout[data-callout="combo"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-mint-text);
+}
+
+.prism-theme .callout[data-callout="combo"] > .callout-content {
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+/* command */
+
+.callout[data-callout="comando"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: command;
+}
+
+
+.prism-theme .callout[data-callout="comando"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="comando"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="comando"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+/* compass */
+
+.callout[data-callout="bussola"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: compass;
+}
+
+.prism-theme .callout[data-callout="bussola"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="bussola"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="bussola"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+/* cone */
+
+.callout[data-callout="cone"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: traffic-cone;
+}
+
+.prism-theme .callout[data-callout="cone"] > .callout-title {
+    color: var(--color-red-text);
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+.prism-theme .callout[data-callout="cone"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-red-text);
+}
+
+.prism-theme .callout[data-callout="cone"] > .callout-content {
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+/* connect */
+
+.callout[data-callout="conectar"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: share-2;
+}
+
+.prism-theme .callout[data-callout="conectar"] > .callout-title {
+    color: var(--color-yellow-text);
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+.prism-theme .callout[data-callout="conectar"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-yellow-text);
+}
+
+.prism-theme .callout[data-callout="conectar"] > .callout-content {
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+/* contact */
+
+.callout[data-callout="contato"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: contact;
+}
+
+.prism-theme .callout[data-callout="contato"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="contato"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="contato"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+/* cross */
+
+.callout[data-callout="cruz"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: cross;
+}
+
+.prism-theme .callout[data-callout="cruz"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="cruz"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="cruz"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+
+/* fingerprint */
+
+.callout[data-callout="digital"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: fingerprint;
+}
+
+.prism-theme .callout[data-callout="digital"] > .callout-title {
+    color: var(--color-red-text);
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+.prism-theme .callout[data-callout="digital"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-red-text);
+}
+
+.prism-theme .callout[data-callout="digital"] > .callout-content {
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+
+/* globe */
+
+.callout[data-callout="globo"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: globe;
+}
+
+
+.prism-theme .callout[data-callout="globo"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="globo"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="globo"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+
+/* hexagon */
+
+.callout[data-callout="hexagono"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: hexagon;
+}
+
+.prism-theme .callout[data-callout="hexagono"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="hexagono"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="hexagono"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+
+/* industry */
+
+.callout[data-callout="industria"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: building-2;
+}
+
+.prism-theme .callout[data-callout="industria"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="industria"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="industria"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+/* joystick */
+
+.callout[data-callout="controle"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: joystick;
+}
+
+.prism-theme .callout[data-callout="controle"] > .callout-title {
+    color: var(--color-pink-text);
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+.prism-theme .callout[data-callout="controle"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-pink-text);
+}
+
+.prism-theme .callout[data-callout="controle"] > .callout-content {
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+/* keaton */
+
+.callout[data-callout="keaton"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: quote;
+}
+
+.prism-theme .callout[data-callout="keaton"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="keaton"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="keaton"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+/* leaf */
+
+.callout[data-callout="folha"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: leaf;
+}
+
+.prism-theme .callout[data-callout="folha"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="folha"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="folha"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+/* link */
+
+.callout[data-callout="link"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: link;
+}
+
+.prism-theme .callout[data-callout="link"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="link"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="link"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+
+/* locate */
+
+.callout[data-callout="localizar"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: locate-fixed;
+}
+
+.prism-theme .callout[data-callout="localizar"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="localizar"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="localizar"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+
+
+/* map */
+
+.callout[data-callout="mapa"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: map;
+}
+
+.prism-theme .callout[data-callout="mapa"] > .callout-title {
+    color: var(--color-cyan-text);
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+.prism-theme .callout[data-callout="mapa"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-cyan-text);
+}
+
+.prism-theme .callout[data-callout="mapa"] > .callout-content {
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+/* milestone */
+
+.callout[data-callout="marco"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: milestone;
+}
+
+.prism-theme .callout[data-callout="marco"] > .callout-title {
+    color: var(--color-pink-text);
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+.prism-theme .callout[data-callout="marco"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-pink-text);
+}
+
+.prism-theme .callout[data-callout="marco"] > .callout-content {
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+/* network */
+
+.callout[data-callout="rede"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: network;
+}
+
+.prism-theme .callout[data-callout="rede"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="rede"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="rede"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+
+/* notes */
+
+.callout[data-callout="notas"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: file-text;
+}
+
+.prism-theme .callout[data-callout="notas"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="notas"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="notas"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+/* orbit */
+
+.callout[data-callout="orbita"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: orbit;
+}
+
+.prism-theme .callout[data-callout="orbita"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="orbita"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="orbita"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+/* parking */
+
+.callout[data-callout="estacionamento"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: parking-square;
+}
+
+.prism-theme .callout[data-callout="estacionamento"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="estacionamento"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="estacionamento"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+
+/* planet */
+
+.callout[data-callout="planeta"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: globe-2;
+}
+
+.prism-theme .callout[data-callout="planeta"] > .callout-title {
+    color: var(--color-cyan-text);
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+.prism-theme .callout[data-callout="planeta"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-cyan-text);
+}
+
+.prism-theme .callout[data-callout="planeta"] > .callout-content {
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+
+/* play */
+
+.callout[data-callout="play"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: gamepad-2;
+}
+
+.prism-theme .callout[data-callout="play"] > .callout-title {
+    color: var(--color-mint-text);
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+.prism-theme .callout[data-callout="play"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-mint-text);
+}
+
+.prism-theme .callout[data-callout="play"] > .callout-content {
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+/* puzzle */
+
+.callout[data-callout="quebra-cabeca"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: puzzle;
+}
+
+.prism-theme .callout[data-callout="quebra-cabeca"] > .callout-title {
+    color: var(--color-yellow-text);
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+.prism-theme .callout[data-callout="quebra-cabeca"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-yellow-text);
+}
+
+.prism-theme .callout[data-callout="quebra-cabeca"] > .callout-content {
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+/* radar */
+
+.callout[data-callout="radar"] {
+    --callout-color: 34, 184, 207;
+    --callout-icon: radar;
+}
+
+.prism-theme .callout[data-callout="radar"] > .callout-title {
+    color: var(--color-cyan-text);
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+.prism-theme .callout[data-callout="radar"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-cyan-text);
+}
+
+.prism-theme .callout[data-callout="radar"] > .callout-content {
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+/* rainbow */
+
+.callout[data-callout="arco-iris"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: rainbow;
+}
+
+.prism-theme .callout[data-callout="arco-iris"] > .callout-title {
+    color: var(--color-pink-text);
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+.prism-theme .callout[data-callout="arco-iris"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-pink-text);
+}
+
+.prism-theme .callout[data-callout="arco-iris"] > .callout-content {
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+/* recycle */
+
+.callout[data-callout="reciclar"] {
+    --callout-color: 18, 184, 134;
+    --callout-icon: refresh-ccw;
+}
+
+.prism-theme .callout[data-callout="reciclar"] > .callout-title {
+    color: var(--color-mint-text);
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+.prism-theme .callout[data-callout="reciclar"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-mint-text);
+}
+
+.prism-theme .callout[data-callout="reciclar"] > .callout-content {
+    background-color: hsla(var(--color-mint-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-mint-tint);
+}
+
+
+/* rocket */
+
+.callout[data-callout="foguete"] {
+    --callout-color: 34, 184, 207;
+    --callout-icon: rocket;
+}
+
+.prism-theme .callout[data-callout="foguete"] > .callout-title {
+    color: var(--color-cyan-text);
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+.prism-theme .callout[data-callout="foguete"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-cyan-text);
+}
+
+.prism-theme .callout[data-callout="foguete"] > .callout-content {
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+/* sailboat */
+
+.callout[data-callout="veleiro"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: sailboat;
+}
+
+.prism-theme .callout[data-callout="veleiro"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="veleiro"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="veleiro"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+/* script */
+
+.callout[data-callout="roteiro"] {
+    --callout-color: 134, 142, 150;
+    --callout-icon: scroll;
+}
+
+.prism-theme .callout[data-callout="roteiro"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-theme .callout[data-callout="roteiro"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-theme .callout[data-callout="roteiro"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+
+
+/* shell */
+
+.callout[data-callout="concha"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: shell;
+}
+
+.prism-theme .callout[data-callout="concha"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="concha"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="concha"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+/* ship */
+
+.callout[data-callout="navio"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: ship;
+}
+
+.prism-theme .callout[data-callout="navio"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="navio"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="navio"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+/* shipwheel */
+
+.callout[data-callout="timao"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: shipwheel;
+}
+
+.prism-theme .callout[data-callout="timao"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="timao"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="timao"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+/* snowflake */
+
+.callout[data-callout="floco-de-neve"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: snowflake;
+}
+
+.prism-theme .callout[data-callout="floco-de-neve"] > .callout-title {
+    color: var(--color-blue-text);
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+.prism-theme .callout[data-callout="floco-de-neve"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-blue-text);
+}
+
+.prism-theme .callout[data-callout="floco-de-neve"] > .callout-content {
+    background-color: hsla(var(--color-blue-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-blue-tint);
+}
+
+/* sparkles */
+
+.callout[data-callout="brilhos"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: sparkle;
+}
+
+.prism-theme .callout[data-callout="brilhos"] > .callout-title {
+    color: var(--color-yellow-text);
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+.prism-theme .callout[data-callout="brilhos"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-yellow-text);
+}
+
+.prism-theme .callout[data-callout="brilhos"] > .callout-content {
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+/* sprout */
+
+.callout[data-callout="broto"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: sprout;
+}
+
+.prism-theme .callout[data-callout="broto"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="broto"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="broto"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+
+/* sun */
+
+.callout[data-callout="sol"] {
+    --callout-color: 199, 196, 0;
+    --callout-icon: sun;
+}
+
+.prism-theme .callout[data-callout="sol"] > .callout-title {
+    color: var(--color-yellow-text);
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+.prism-theme .callout[data-callout="sol"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-yellow-text);
+}
+
+.prism-theme .callout[data-callout="sol"] > .callout-content {
+    background-color: hsla(var(--color-yellow-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-yellow-tint);
+}
+
+
+
+/* train */
+
+.callout[data-callout="trem"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: train;
+}
+
+.prism-theme .callout[data-callout="trem"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="trem"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="trem"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+/* training */
+
+.callout[data-callout="treino"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: dumbbell;
+}
+
+.prism-theme .callout[data-callout="treino"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="treino"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="treino"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+/* tram-front */
+
+.callout[data-callout="bonde"] {
+    --callout-color: 255, 146, 43;
+    --callout-icon: tram-front;
+}
+
+.prism-theme .callout[data-callout="bonde"] > .callout-title {
+    color: var(--color-orange-text);
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+.prism-theme .callout[data-callout="bonde"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-orange-text);
+}
+
+.prism-theme .callout[data-callout="bonde"] > .callout-content {
+    background-color: hsla(var(--color-orange-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-orange-tint);
+}
+
+/* trees */
+
+.callout[data-callout="arvores"] {
+    --callout-color: 64, 192, 87;
+    --callout-icon: trees;
+}
+
+.prism-theme .callout[data-callout="arvores"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.prism-theme .callout[data-callout="arvores"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-theme .callout[data-callout="arvores"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+/* tower-control */
+
+.callout[data-callout="torre"] {
+    --callout-color: 233, 124, 238;
+    --callout-icon: tower-control;
+}
+
+.prism-theme .callout[data-callout="torre"] > .callout-title {
+    color: var(--color-pink-text);
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+.prism-theme .callout[data-callout="torre"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-pink-text);
+}
+
+.prism-theme .callout[data-callout="torre"] > .callout-content {
+    background-color: hsla(var(--color-pink-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-pink-tint);
+}
+
+
+/* user */
+
+.callout[data-callout="usuario"] {
+    --callout-color: 77, 171, 247;
+    --callout-icon: user;
+}
+
+.prism-theme .callout[data-callout="usuario"] > .callout-title {
+    color: var(--color-cyan-text);
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+.prism-theme .callout[data-callout="usuario"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-cyan-text);
+}
+
+.prism-theme .callout[data-callout="usuario"] > .callout-content {
+    background-color: hsla(var(--color-cyan-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-cyan-tint);
+}
+
+/* venetian */
+
+.callout[data-callout="veneziana"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: venetian-mask;
+}
+
+.prism-theme .callout[data-callout="veneziana"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="veneziana"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="veneziana"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+/* video */
+
+.callout[data-callout="video"] {
+    --callout-color: 151, 117, 250;
+    --callout-icon: clapperboard;
+}
+
+.prism-theme .callout[data-callout="video"] > .callout-title {
+    color: var(--color-purple-text);
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+.prism-theme .callout[data-callout="video"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-purple-text);
+}
+
+.prism-theme .callout[data-callout="video"] > .callout-content {
+    background-color: hsla(var(--color-purple-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-purple-tint);
+}
+
+
+/* watch */
+.callout[data-callout="relogio"] {
+    --callout-color: 250, 82, 82;
+    --callout-icon: watch;
+}
+
+.prism-theme .callout[data-callout="relogio"] > .callout-title {
+    color: var(--color-red-text);
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+.prism-theme .callout[data-callout="relogio"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-red-text);
+}
+
+.prism-theme .callout[data-callout="relogio"] > .callout-content {
+    background-color: hsla(var(--color-red-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-red-tint);
+}
+
+
+

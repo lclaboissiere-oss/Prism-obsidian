@@ -1,0 +1,32 @@
+/* custom-callouts.css — callouts personalizados
+   Atenção (amarelo) · Importante (vermelho) · Prioridade (laranja) */
+
+/* ⚠️ Atenção — amarelo */
+.callout[data-callout="atenção"],
+.callout[data-callout="atencao"] {
+  --callout-color: 216, 168, 45;
+  --callout-icon: lucide-alert-triangle;
+}
+
+/* ❗ Importante — vermelho */
+.callout[data-callout="importante"] {
+  --callout-color: 201, 71, 61;
+  --callout-icon: lucide-alert-octagon;
+}
+
+/* 🔥 Prioridade — laranja */
+.callout[data-callout="prioridade"] {
+  --callout-color: 216, 120, 55;
+  --callout-icon: lucide-flame;
+}
+
+/* 💡 Nota — âmbar, com emoji de lâmpada como ícone */
+.callout[data-callout="nota"] {
+  --callout-color: 224, 182, 115;   /* âmbar da paleta do vault */
+}
+.callout[data-callout="nota"] .callout-icon svg { display: none; }
+.callout[data-callout="nota"] .callout-icon::before {
+  content: "💡";
+  font-size: 1.15em;
+  line-height: 1;
+}
